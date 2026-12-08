@@ -94,7 +94,7 @@ def main() -> int:
 
         append_history(HISTORY_FILE, entry)
 
-        print(f"\nWeather for {city}:")
+        print(f"\nCurrent weather for {city}:")
         print(f"  temp : {entry['temperature_c']} °C")
         print(f"  wind : {entry['wind_speed_kmh']} km/h")
         print(f"\nLogged to {HISTORY_FILE.resolve()}")
