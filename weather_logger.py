@@ -79,7 +79,7 @@ def append_history(path: Path, entry: dict) -> None:
 
 def main() -> int:
     try:
-        city_input = input("Enter a city name (e.g. New York, London, Tokyo, Miami, Paris): ")
+        city_input = input("Enter city:")
         city, latitude, longitude = resolve_city(city_input)
         weather = fetch_weather(latitude, longitude)
 
@@ -95,8 +95,8 @@ def main() -> int:
         append_history(HISTORY_FILE, entry)
 
         print(f"\nWeather for {city}:")
-        print(f"  Temperature : {entry['temperature_c']} °C")
-        print(f"  Wind speed  : {entry['wind_speed_kmh']} km/h")
+        print(f"  temp : {entry['temperature_c']} °C")
+        print(f"  wind : {entry['wind_speed_kmh']} km/h")
         print(f"\nLogged to {HISTORY_FILE.resolve()}")
         return 0
 
